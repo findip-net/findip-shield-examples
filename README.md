@@ -6,7 +6,7 @@
 
 Minimal, runnable examples of [FindIP Shield](https://www.findip.net/shield/overview) in the frameworks people build signup forms with.
 
-Shield adds visitor risk signals to a website: VPN, proxy, Tor, relay, hosting, datacenter and malicious-IP activity, with a risk score, the reasons behind it and a recommendation for each visit and form submit. A browser SDK reports the visit; your server verifies the session before it acts.
+Shield adds visitor risk signals to a website: VPN, proxy, Tor, relay and malicious-IP activity, with a risk score, the reasons behind it and a recommendation for each visit and form submit. A browser SDK reports the visit; your server verifies the session before it acts.
 
 Each example is the same small app: a signup form, the SDK started once with the site key from configuration, the signup attempt reported, and, where the framework has a server, the session verified on the server before the account is created.
 
