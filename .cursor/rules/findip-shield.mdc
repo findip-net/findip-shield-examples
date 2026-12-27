@@ -5,7 +5,7 @@ alwaysApply: false
 
 # Add FindIP Shield to this project
 
-FindIP Shield scores website visits and form submits using risk signals: VPN, proxy, Tor, relay, hosting, datacenter and malicious-IP activity, plus session behaviour such as a changing IP or country. It has two parts:
+FindIP Shield scores website visits and form submits using risk signals: VPN, proxy, Tor, relay and malicious-IP activity, plus session behaviour such as a changing IP or country. It has two parts:
 
 - A **browser SDK** (`@findip/shield` on npm, or a script tag) that reports page views and form submits. It sends form metadata only, never form values.
 - A **server verification** call that your backend makes with a secret key before a sensitive action. This is where decisions are made.
